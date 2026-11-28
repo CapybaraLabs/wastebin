@@ -4,3 +4,7 @@ node_modules
 *.swo
 data
 *.DS_Store
+.git
+.github
+Dockerfile
+config.json
